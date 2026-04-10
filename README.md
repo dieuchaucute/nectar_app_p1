@@ -1,50 +1,13 @@
-# Welcome to your Expo app 👋
+## Nguyễn Thị Diệu Châu - 23810310183 - D18CNPM4
+## Thực hành 10/04/2026 (N2): Nectar App - P1 - Onboard + SignIn/SignUp
+<img width="1080" height="2408" alt="image" src="https://github.com/user-attachments/assets/072059b2-6f2c-4703-9b17-78d244f47e3f" />
+<img width="1080" height="2408" alt="image" src="https://github.com/user-attachments/assets/62936a64-6724-42c5-9686-a891144cd1b2" />
+<img width="1080" height="2408" alt="image" src="https://github.com/user-attachments/assets/4d9a2ea3-25b7-4700-a2ab-a8c6559b5eb0" />
+<img width="1080" height="2408" alt="image" src="https://github.com/user-attachments/assets/3a872c66-941a-4e93-9925-2e5231897922" />
+<img width="1080" height="2408" alt="image" src="https://github.com/user-attachments/assets/1c90878e-cc88-4812-95a7-84b4c14d8139" />
+<img width="1080" height="2408" alt="image" src="https://github.com/user-attachments/assets/910f9762-f097-4143-8464-73ea7a61b775" />
+<img width="1080" height="2408" alt="image" src="https://github.com/user-attachments/assets/2b678218-2c96-430c-8bd5-fc40b7d0e58a" />
+<img width="1080" height="2408" alt="image" src="https://github.com/user-attachments/assets/3812aa18-2efa-4043-8a1c-290a6e52b536" />
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-## Get started
 
-1. Install dependencies
-
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
